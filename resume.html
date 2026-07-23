@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kamal Raj A P | Resume</title>
+    <style>
+        :root { --ink: #172033; --muted: #536176; --accent: #2563eb; --line: #dbe3ee; }
+        * { box-sizing: border-box; }
+        body { margin: 0; background: #eef2f7; color: var(--ink); font-family: Arial, sans-serif; line-height: 1.5; }
+        .toolbar { display: flex; justify-content: flex-end; max-width: 210mm; margin: 20px auto 0; }
+        .print { border: 0; background: var(--accent); color: #fff; padding: 11px 16px; font-size: 14px; font-weight: 700; cursor: pointer; border-radius: 4px; }
+        main { width: 210mm; min-height: 297mm; margin: 16px auto 32px; padding: 17mm 18mm; background: #fff; box-shadow: 0 8px 30px rgba(23, 32, 51, .12); }
+        header { border-bottom: 3px solid var(--accent); padding-bottom: 14px; }
+        h1 { margin: 0; font-size: 31px; letter-spacing: 0; }
+        .role { margin: 3px 0 8px; color: var(--accent); font-size: 16px; font-weight: 700; }
+        .contact { color: var(--muted); font-size: 12px; }
+        section { margin-top: 20px; }
+        h2 { margin: 0 0 8px; color: var(--accent); font-size: 14px; letter-spacing: .08em; text-transform: uppercase; }
+        p { margin: 0; font-size: 13px; }
+        .entry { margin-top: 12px; }
+        .entry:first-of-type { margin-top: 0; }
+        .entry-title { font-size: 14px; font-weight: 700; }
+        .meta { color: var(--muted); font-size: 12px; }
+        ul { margin: 5px 0 0; padding-left: 18px; font-size: 13px; }
+        li + li { margin-top: 3px; }
+        @media print { body { background: #fff; } .toolbar { display: none; } main { margin: 0; box-shadow: none; } }
+        @media (max-width: 760px) { main { width: 100%; min-height: 0; margin: 0; padding: 32px 22px; } .toolbar { margin: 12px 16px; } }
+    </style>
+</head>
+<body>
+    <div class="toolbar"><button class="print" type="button" onclick="window.print()">Download / Print PDF</button></div>
+    <main>
+        <header>
+            <h1>Kamal Raj A P</h1>
+            <p class="role">Full-Stack Developer</p>
+            <p class="contact">Madurai, India | +91 9342766347 | kamalrajchandran11@gmail.com | linkedin.com/in/kamalraj11</p>
+        </header>
+        <section><h2>Career Objective</h2><p>M.Sc. Computer Science graduate and aspiring Full-Stack Developer with practical experience building web applications and managing databases. Passionate about backend development, modern frameworks, and delivering clean, efficient software solutions.</p></section>
+        <section><h2>Technical Skills</h2><p><strong>Programming:</strong> Java, JavaScript | <strong>Frontend:</strong> React.js, HTML5, CSS3 | <strong>Backend:</strong> Node.js, Express.js, ASP.NET Core (C#) | <strong>Databases:</strong> MySQL, MS SQL Server, MongoDB | <strong>Tools & Concepts:</strong> Git & GitHub, SDLC, Operating Systems, Networking Basics, MS Office</p></section>
+        <section><h2>Internship</h2><div class="entry"><p class="entry-title">Full-Stack Web Developer Intern | FuturiK Technologies</p><p class="meta">24 Nov 2025 - 03 Jan 2026 | Madurai, India</p><ul><li>Developed MRM Paint Inventory & House Design System for inventory, customer ordering, and AI-based paint visualization.</li><li>Built authentication, role-based dashboards, product and inventory management, cart, order processing, and reporting modules.</li><li>Integrated MS SQL Server and Gemini API for secure data management and AI-powered house paint previews.</li><li>Tech stack: ASP.NET Core (C#), MS SQL Server, Gemini API.</li></ul></div></section>
+        <section><h2>Projects</h2><div class="entry"><p class="entry-title">Cognitive Memory Games</p><p class="meta">Jan 2024 - May 2024</p><ul><li>Developed a full-stack cognitive game with authentication, personalized dashboards, CRUD operations, score tracking, and user data management.</li><li>Built an admin panel for user management, usage analytics, and gameplay activity tracking.</li><li>Tech stack: HTML, CSS, JavaScript, PHP, MySQL.</li></ul></div></section>
+        <section><h2>Education</h2><div class="entry"><p class="entry-title">M.Sc Computer Science (82%) | Thiagarajar College, Madurai</p><p class="meta">2024 - 2026 | Madurai, India</p></div></section>
+        <section><h2>Certifications & Achievements</h2><p>Database Design - Oracle Academy | MongoDB Basics - MongoDB University | Soft Skills & Communication - ICT Academy</p><ul><li>1st Prize - Byte Blitz (Tech Marathon)</li><li>1st Prize - Techno Twise</li><li>2nd Prize - Hackathon</li></ul></section>
+        <section><h2>Additional</h2><p><strong>Areas of Interest:</strong> Full-Stack Development, Backend Engineering, Database Design & Management, Software Architecture</p><p><strong>Strengths:</strong> Problem Solving, Critical Thinking, Quick Learner, Clear Communication</p><p><strong>Position of Responsibility:</strong> Placement Representative, Thiagarajar College | Nov 2024 - 2026</p></section>
+    </main>
+</body>
+</html>

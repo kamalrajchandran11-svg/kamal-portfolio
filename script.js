@@ -118,7 +118,6 @@ window.addEventListener('load', reveal);
 // Trigger on scroll
 window.addEventListener('scroll', reveal);
 
-
 // --- Contact Form Submission Prevent Default ---
 const contactForm = document.getElementById('contactForm');
 if(contactForm) {

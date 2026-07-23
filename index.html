@@ -4,8 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kamal Raj | Portfolio</title>
-    <meta name="description" content="Portfolio of Kamal Raj, M.Sc Computer Science Student and Web Developer.">
+    <title>Kamal Raj A P | Full-Stack Developer</title>
+    <meta name="description" content="Portfolio of Kamal Raj A P, an aspiring Full-Stack Developer based in Madurai, India.">
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -16,7 +16,7 @@
 
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
     <!-- CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
@@ -26,14 +26,11 @@
     <!-- Navigation -->
     <header class="header">
         <nav class="navbar">
-            <div class="logo-container" style="display: flex; align-items: center; gap: 12px;">
-                <img src="profile.jpg" alt="Kamal Raj"
-                    style="width: 45px; height: 45px; border-radius: 50%; object-fit: cover; border: 2px solid var(--primary-color); box-shadow: 0 0 10px rgba(139, 92, 246, 0.3);">
-                <a href="#home" class="logo" style="margin: 0;">KR.</a>
-            </div>
+             
             <ul class="nav-links">
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
+                <li><a href="#resume">Resume</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#experience">Experience</a></li>
@@ -56,22 +53,37 @@
 
     <!-- Home Section -->
     <section id="home" class="hero">
-        <div class="video-container">
-            <video autoplay loop muted playsinline class="bg-video">
-                <!-- Placeholder background video -->
-                <source src="https://cdn.pixabay.com/video/2021/08/04/83896-584742464_large.mp4" type="video/mp4">
-            </video>
-            <div class="video-overlay"></div>
-        </div>
+        <div class="container">
+            <div class="hero-content reveal">
+                <div class="hero-text">
+                    <p class="hero-eyebrow">Full-Stack Developer</p>
+                    <h1 class="hero-title">Hi, I'm <span class="gradient-text name-lock">Kamal Raj A P</span></h1>
+                    <p class="hero-subtitle">I build responsive web applications with clean interfaces, practical backend logic, and reliable database integration.</p>
 
-        <div class="hero-content reveal">
-            <h1 class="hero-title">Hi, I'm <span class="gradient-text">Kamal Raj</span></h1>
-            <p class="hero-subtitle">M.Sc Computer Science Graduate | Web Developer</p>
-            <a href="#projects" class="btn btn-primary">View My Work <i class="fa-solid fa-arrow-down"></i></a>
-            <div class="social-links-hero">
-                <a href="https://linkedin.com/in/kamalraj11" target="_blank" aria-label="LinkedIn"><i
-                        class="fa-brands fa-linkedin-in"></i></a>
-                <a href="#" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                    <div class="hero-actions">
+                        <a href="#projects" class="btn btn-primary">
+                            View My Work <i class="fa-solid fa-arrow-down"></i>
+                        </a>
+
+                        <a href="Kamal-Raj-AP-Resume.pdf" target="_blank" rel="noopener" type="application/pdf" class="btn btn-secondary">
+                            View Resume <i class="fa-regular fa-file-lines"></i>
+                        </a>
+                    </div>
+
+                    <div class="social-links-hero">
+                        <a href="https://linkedin.com/in/kamalraj11" target="_blank" rel="noopener" aria-label="LinkedIn">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+
+                        <a href="https://github.com/Kamal-Raj-AP" target="_blank" rel="noopener" aria-label="GitHub">
+                            <i class="fa-brands fa-github"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero-image">
+                    <img src="myprofile.png" alt="Kamal Raj A P">
+                </div>
             </div>
         </div>
     </section>
@@ -82,13 +94,11 @@
             <h2 class="section-title reveal">About Me</h2>
             <div class="about-content reveal">
                 <div class="about-text">
-                    <p>I am an M.Sc Computer Science graduate with a strong interest in Web Development. I have hands-on
-                        experience in HTML, CSS, JavaScript, and database technologies like MySQL through academic and
-                        project work.</p>
+                    <p>I am an M.Sc Computer Science graduate and aspiring Full-Stack Developer with practical
+                        experience building web applications and managing databases.</p>
                     <br>
-                    <p>I am passionate about building responsive and user-friendly web applications and continuously
-                        improving my skills by working on real-world projects. I am eager to start my career in web
-                        development and contribute to meaningful projects while growing as a developer.</p>
+                    <p>I enjoy backend development, modern frameworks, and creating clean, efficient software
+                        solutions that are easy for people to use.</p>
                 </div>
 
                 <div class="strengths-cards">
@@ -106,8 +116,26 @@
                     </div>
                     <div class="strength-card">
                         <i class="fa-solid fa-users"></i>
-                        <h3>Understanding Users</h3>
+                        <h3>Clear Communication</h3>
                     </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Resume Section -->
+    <section id="resume" class="resume section-padding bg-alt">
+        <div class="container">
+            <div class="resume-panel reveal">
+                <div class="resume-icon" aria-hidden="true"><i class="fa-solid fa-file-arrow-down"></i></div>
+                <div class="resume-copy">
+                    <p class="resume-eyebrow">Career Profile</p>
+                    <h2>My Resume</h2>
+                    <p>Explore my full-stack experience, technical skills, projects, education, and achievements.</p>
+                </div>
+                <div class="resume-actions">
+                    <a href="Kamal-Raj-AP-Resume.pdf" target="_blank" rel="noopener" type="application/pdf" class="btn btn-secondary">View <i class="fa-regular fa-eye"></i></a>
+                    <a href="Kamal-Raj-AP-Resume.pdf" download="Kamal-Raj-AP-Resume.pdf" type="application/pdf" class="btn btn-primary">Download <i class="fa-solid fa-download"></i></a>
                 </div>
             </div>
         </div>
@@ -119,81 +147,11 @@
             <h2 class="section-title reveal">My Skills</h2>
             <div class="skills-container reveal">
 
-                <div class="skill-category">
-                    <h3 class="category-title"><i class="fa-solid fa-code"></i> Programming</h3>
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>Java</span>
-                            <span>80%</span>
-                        </div>
-                        <div class="progress-bar">
-                            <div class="progress" style="width: 80%;"></div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <h3 class="category-title"><i class="fa-solid fa-laptop-code"></i> Web Technologies</h3>
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>HTML5</span>
-                            <span>95%</span>
-                        </div>
-                        <div class="progress-bar">
-                            <div class="progress" style="width: 95%;"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>CSS3</span>
-                            <span>90%</span>
-                        </div>
-                        <div class="progress-bar">
-                            <div class="progress" style="width: 90%;"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>JavaScript</span>
-                            <span>85%</span>
-                        </div>
-                        <div class="progress-bar">
-                            <div class="progress" style="width: 85%;"></div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <h3 class="category-title"><i class="fa-solid fa-database"></i> Database</h3>
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>MySQL</span>
-                            <span>80%</span>
-                        </div>
-                        <div class="progress-bar">
-                            <div class="progress" style="width: 80%;"></div>
-                        </div>
-                    </div>
-                    <div class="skill-item">
-                        <div class="skill-info">
-                            <span>MongoDB (Basics)</span>
-                            <span>60%</span>
-                        </div>
-                        <div class="progress-bar">
-                            <div class="progress" style="width: 60%;"></div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="skill-category">
-                    <h3 class="category-title"><i class="fa-solid fa-toolbox"></i> Tools</h3>
-                    <div class="skill-tags">
-                        <span class="tag">Git</span>
-                        <span class="tag">GitHub</span>
-                        <span class="tag">VS Code</span>
-                        <span class="tag">MS Office</span>
-                    </div>
-                </div>
+                <div class="skill-category"><h3 class="category-title"><i class="fa-solid fa-code"></i> Programming</h3><div class="skill-tags"><span class="tag"><i class="devicon-java-plain colored"></i>Java</span><span class="tag"><i class="devicon-javascript-plain colored"></i>JavaScript</span></div></div>
+                <div class="skill-category"><h3 class="category-title"><i class="fa-solid fa-display"></i> Frontend</h3><div class="skill-tags"><span class="tag"><i class="devicon-react-original colored"></i>React.js</span><span class="tag"><i class="devicon-html5-plain colored"></i>HTML5</span><span class="tag"><i class="devicon-css3-plain colored"></i>CSS3</span></div></div>
+                <div class="skill-category"><h3 class="category-title"><i class="fa-solid fa-server"></i> Backend</h3><div class="skill-tags"><span class="tag"><i class="devicon-nodejs-plain colored"></i>Node.js</span><span class="tag"><i class="devicon-express-original"></i>Express.js</span><span class="tag"><i class="devicon-dotnetcore-plain colored"></i>ASP.NET Core (C#)</span></div></div>
+                <div class="skill-category"><h3 class="category-title"><i class="fa-solid fa-database"></i> Databases</h3><div class="skill-tags"><span class="tag"><i class="devicon-mysql-plain colored"></i>MySQL</span><span class="tag"><i class="devicon-microsoftsqlserver-plain colored"></i>MS SQL Server</span><span class="tag"><i class="devicon-mongodb-plain colored"></i>MongoDB</span></div></div>
+                <div class="skill-category"><h3 class="category-title"><i class="fa-solid fa-toolbox"></i> Tools & Concepts</h3><div class="skill-tags"><span class="tag"><i class="devicon-git-plain colored"></i>Git & GitHub</span><span class="tag"><i class="fa-solid fa-users"></i>GitHub Collaboration</span><span class="tag"><i class="fa-solid fa-list-check"></i>ATS Tracker Workflows</span><span class="tag"><i class="fa-solid fa-diagram-project"></i>SDLC</span><span class="tag"><i class="fa-solid fa-desktop"></i>Operating Systems</span><span class="tag"><i class="fa-solid fa-network-wired"></i>Networking Basics</span><span class="tag"><i class="fa-solid fa-file-word"></i>MS Office</span></div></div>
 
             </div>
         </div>
@@ -214,7 +172,13 @@
                     </div>
                     <div class="project-info">
                         <h3>Cognitive Memory Games</h3>
-                        <p>Browser-based interactive memory game featuring levels, score tracking, and sessions.</p>
+                        <p class="project-period">Jan 2024 - May 2024</p>
+                        <ul class="project-details">
+                            <li>Developed a full-stack web application to enhance users' memory and cognitive skills through interactive gaming experiences.</li>
+                            <li>Implemented user authentication, a personalized dashboard, CRUD operations, score tracking, and user data management using PHP and MySQL.</li>
+                            <li>Built an admin panel to manage users, monitor game usage, view analytics, and track user activity and gameplay statistics.</li>
+                            <li>Designed a responsive, user-friendly interface with secure database integration for profiles, game progress, and performance.</li>
+                        </ul>
                         <div class="tech-stack">
                             <span>HTML</span>
                             <span>CSS</span>
@@ -226,23 +190,63 @@
                 </div>
 
                 <!-- Project 2 -->
+               
+
+                <!-- Project 3 -->
                 <div class="project-card">
                     <div class="project-img">
                         <div class="project-overlay">
-                            <span>Portfolio Website</span>
+                            <span>Paint Platform</span>
                         </div>
                     </div>
                     <div class="project-info">
-                        <h3>Personal Portfolio</h3>
-                        <p>Designed and developed a personal portfolio website to showcase skills, projects, and
-                            achievements. Fully responsive and user-friendly design including project demos, contact
-                            form, and resume details.</p>
+                        <h3>Real-Time Efficient Paint Inventory & House Design Visualization</h3>
+                        <p class="project-period"><a href="https://futuriktechnologies.com/" target="_blank" rel="noopener" class="company-link">FuturiK Technologies</a> Project</p>
+                        <p>Developed a full-stack web application for MRM Paint to streamline paint inventory management, customer ordering, and AI-powered house paint visualization.</p>
+                        <h4 class="project-subheading">Key Features</h4>
+                        <ul class="project-details">
+                            <li>User authentication and role-based dashboards.</li>
+                            <li>Product, inventory, cart, and order management.</li>
+                            <li>Reporting and inventory tracking.</li>
+                            <li>AI-powered paint color visualization using Gemini API.</li>
+                            <li>SQL Server database integration and REST APIs.</li>
+                        </ul>
                         <div class="tech-stack">
-                            <span>HTML</span>
-                            <span>CSS</span>
-                            <span>JS</span>
+                            <span>ASP.NET Core</span>
+                            <span>MS SQL Server</span>
+                            <span>REST APIs</span>
+                            <span>Gemini API</span>
                         </div>
+                        <a href="https://kbsinfotech.in/MRMPAINTfinal/index.aspx" target="_blank" rel="noopener" class="project-link">Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i></a>
+                    </div>
+                </div>
 
+                <!-- Project 4 -->
+                <div class="project-card">
+                    <div class="project-img">
+                        <div class="project-overlay">
+                            <span>Recruitment Platform</span>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <h3>AI-Powered Applicant Tracking System</h3>
+                        <p class="project-period"><a href="https://www.zaalima.in/" target="_blank" rel="noopener" class="company-link">Zaalima Development Pvt. Ltd.</a> | Current Internship Project</p>
+                        <p>Currently developing a recruitment platform that streamlines candidate applications and recruiter workflows.</p>
+                        <h4 class="project-subheading">Key Features</h4>
+                        <ul class="project-details">
+                            <li>Applicant and recruiter dashboards.</li>
+                            <li>Resume upload and application management.</li>
+                            <li>Responsive UI with modern design.</li>
+                            <li>API integration for seamless data management.</li>
+                        </ul>
+                        <div class="tech-stack">
+                            <span>React.js</span>
+                            <span>Node.js</span>
+                            <span>Express.js</span>
+                            <span>MongoDB</span>
+                            <span>Material UI</span>
+                        </div>
+                        <a href="https://github.com/ndmp/zaalima_intern" target="_blank" rel="noopener" class="project-link">Project Files <i class="fa-brands fa-github"></i></a>
                     </div>
                 </div>
 
@@ -254,41 +258,42 @@
     <section id="experience" class="experience section-padding bg-alt">
         <div class="container">
             <h2 class="section-title reveal">Experience</h2>
-            <div class="exp-box reveal" style="max-width: 700px; margin: 0 auto;">
-                <div class="card glass-card" style="text-align: left;">
-                    <div class="card-icon" style="text-align: center;"><i class="fa-solid fa-briefcase"></i></div>
-                    <h3 style="text-align: center;">Web Development Intern</h3>
-                    <h4 style="text-align: center;">FuturiK Technologies, Madurai</h4>
-                    <p class="date" style="text-align: center; margin-bottom: 25px;"><i
-                            class="fa-regular fa-calendar"></i> 24 Nov 2025 – 03 Jan 2026</p>
-
-                    <div class="internship-project"
-                        style="border-top: 1px solid rgba(255,255,255,0.1); padding-top: 25px;">
-                        <h4 style="color: var(--primary-color); margin-bottom: 15px; font-size: 1.1rem;">Project: Paint
-                            Inventory & House Design System</h4>
-                        <ul
-                            style="padding-left: 20px; margin-bottom: 20px; color: var(--text-color); opacity: 0.9; line-height: 1.6;">
-                            <li style="margin-bottom: 8px;">Developed a web-based inventory and order management system
-                            </li>
-                            <li style="margin-bottom: 8px;">Implemented secure login, cart functionality, and sales
-                                tracking</li>
-                            <li style="margin-bottom: 8px;">Added house design visualization to help users preview paint
-                                selection</li>
+            <div class="experience-grid reveal">
+                <article class="experience-card">
+                    <div class="experience-icon"><i class="fa-solid fa-briefcase"></i></div>
+                    <div class="experience-body">
+                        <h3>Full Stack Developer Intern</h3>
+                        <h4><a href="https://futuriktechnologies.com/" target="_blank" rel="noopener" class="company-link">FuturiK Technologies</a></h4>
+                        <p class="date"><i class="fa-regular fa-calendar"></i> Nov 2025 - Jan 2026 <span>|</span> Madurai, India</p>
+                        <p class="company-about">FuturiK Technologies is a technology services company focused on practical web, software, and business solutions.</p>
+                        <ul class="experience-list">
+                            <li>Worked as a Full Stack Developer Intern.</li>
+                            <li>Contributed to the development of enterprise web applications.</li>
+                            <li>Collaborated on backend, database, and frontend development.</li>
+                            <li>Gained hands-on experience with ASP.NET Core, SQL Server, REST APIs, and Git.</li>
                         </ul>
-                        <div class="tech-stack" style="justify-content: flex-start; margin-bottom: 20px;">
-                            <span>ASP.NET (C#)</span>
-                            <span>MS SQL Server</span>
-                        </div>
-                        <a href="https://kbsinfotech.in/MRMPAINTfinal/index.aspx" target="_blank" class="project-link"
-                            style="display: inline-flex;">
-                            Live Demo <i class="fa-solid fa-arrow-up-right-from-square"></i>
-                        </a>
                     </div>
-                </div>
+                </article>
+
+                <article class="experience-card">
+                    <div class="experience-icon"><i class="fa-solid fa-laptop-code"></i></div>
+                    <div class="experience-body">
+                        <h3>Web Development Intern</h3>
+                        <h4><a href="https://www.zaalima.in/" target="_blank" rel="noopener" class="company-link">Zaalima Development Pvt. Ltd.</a></h4>
+                        <p class="date"><i class="fa-regular fa-calendar"></i> Jun 2026 - Aug 2026 <span>|</span> Remote</p>
+                        <p class="current-status"><i class="fa-solid fa-circle-notch"></i> Currently ongoing internship</p>
+                        <p class="company-about">Zaalima Development Pvt. Ltd. builds digital products and web solutions, including recruitment and business workflow platforms.</p>
+                        <ul class="experience-list">
+                            <li>Currently working as a Web Development Intern.</li>
+                            <li>Developing an AI-powered Applicant Tracking System.</li>
+                            <li>Built responsive user interfaces and integrated REST APIs.</li>
+                            <li>Worked with React.js, Node.js, Git, and modern web development tools.</li>
+                        </ul>
+                    </div>
+                </article>
             </div>
         </div>
     </section>
-
     <!-- Education Section -->
     <section id="education" class="education section-padding">
         <div class="container">
@@ -308,10 +313,31 @@
                 <div class="timeline-item">
                     <div class="timeline-dot"></div>
                     <div class="timeline-content">
-                        <div class="timeline-date">2021 - 2024</div>
-                        <h3>B.Sc Computer Science</h3>
-                        <h4>Thiagarajar College, Madurai</h4>
+                        <div class="timeline-date">Aug 2021 - May 2024</div>
+                        <h3>Undergraduate</h3>
+                        <h4>B.Sc. Computer Science with Cognitive Systems</h4>
+                        <p>Thiagarajar College, Madurai</p>
                         <p class="grade">Score: 79.56%</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">Jun 2020 - May 2021</div>
+                        <h3>High School</h3>
+                        <h4>Thiagarajar Model Higher Secondary School, Madurai</h4>
+                        <p class="grade">Score: 81.14%</p>
+                    </div>
+                </div>
+
+                <div class="timeline-item">
+                    <div class="timeline-dot"></div>
+                    <div class="timeline-content">
+                        <div class="timeline-date">Jun 2018 - Mar 2019</div>
+                        <h3>Intermediate</h3>
+                        <h4>Thiagarajar Model Higher Secondary School, Madurai</h4>
+                        <p class="grade">Score: 79%</p>
                     </div>
                 </div>
 
@@ -322,41 +348,41 @@
     <!-- Achievements Section -->
     <section id="achievements" class="achievements section-padding bg-alt">
         <div class="container">
-            <h2 class="section-title reveal">Achievements</h2>
+            <h2 class="section-title reveal">Achievements & Certifications</h2>
             <div class="reveal" style="max-width: 800px; margin: 0 auto;">
                 <ul class="cert-list">
                     <li>
                         <i class="fa-solid fa-trophy highlight"></i>
                         <div>
-                            <strong>1st Prize – Byte Blitz (Tech Marathon)</strong>
+                            <strong>1st Prize - Byte Blitz (Tech Marathon)</strong>
                             <span>Fatima College</span>
                         </div>
                     </li>
                     <li>
                         <i class="fa-solid fa-trophy highlight"></i>
                         <div>
-                            <strong>1st Prize – Techno Twise</strong>
+                            <strong>1st Prize - Techno Twise</strong>
                             <span>Thiagarajar College</span>
                         </div>
                     </li>
                     <li>
                         <i class="fa-solid fa-medal highlight"></i>
                         <div>
-                            <strong>2nd Prize – Hackathon</strong>
+                            <strong>2nd Prize - Hackathon</strong>
                             <span>Sourashtra College</span>
                         </div>
                     </li>
                     <li>
                         <i class="fa-solid fa-trophy highlight"></i>
                         <div>
-                            <strong>1st Prize – Criminal Case</strong>
+                            <strong>1st Prize - Criminal Case</strong>
                             <span>Sethu Institute of Tech (Electronics)</span>
                         </div>
                     </li>
                     <li>
                         <i class="fa-solid fa-trophy highlight"></i>
                         <div>
-                            <strong>1st Prize – Tech Skit (Short Film)</strong>
+                            <strong>1st Prize - Tech Skit (Short Film)</strong>
                             <span>Fatima College</span>
                         </div>
                     </li>
@@ -365,6 +391,35 @@
         </div>
     </section>
 
+
+    <!-- Certifications & Leadership Section -->
+    <section class="achievements section-padding">
+        <div class="container">
+            <h2 class="section-title reveal">Certifications</h2>
+            <div class="reveal" style="max-width: 800px; margin: 0 auto;">
+                <ul class="cert-list">
+                    <li><i class="fa-solid fa-certificate highlight"></i><div><strong>Database Design</strong><span>Oracle Academy</span></div><div class="certificate-actions"><a href="certificates/database-design-certificate.pdf" target="_blank" rel="noopener" class="cert-action cert-view-icon" aria-label="View Database Design certificate" title="View certificate"><i class="fa-regular fa-eye"></i></a></div></li>
+                    <li><i class="fa-solid fa-certificate highlight"></i><div><strong>MongoDB Basics</strong><span>MongoDB University</span></div><div class="certificate-actions"><a href="certificates/mongodb-basics-certificate.pdf" target="_blank" rel="noopener" class="cert-action cert-view-icon" aria-label="View MongoDB Basics certificate" title="View certificate"><i class="fa-regular fa-eye"></i></a></div></li>
+                    <li><i class="fa-solid fa-certificate highlight"></i><div><strong>Soft Skills & Communication</strong><span>ICT Academy</span></div><div class="certificate-actions"><a href="certificates/soft-skills-communication-certificate.pdf" target="_blank" rel="noopener" class="cert-action cert-view-icon" aria-label="View Soft Skills and Communication certificate" title="View certificate"><i class="fa-regular fa-eye"></i></a></div></li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Leadership Section -->
+    <section id="leadership" class="leadership section-padding bg-alt">
+        <div class="container">
+            <h2 class="section-title reveal">Leadership / Positions of Responsibility</h2>
+            <article class="leadership-card reveal">
+                <div class="leadership-icon"><i class="fa-solid fa-user-tie"></i></div>
+                <div>
+                    <h3>Placement Representative</h3>
+                    <p class="leadership-meta">Thiagarajar College | Nov 2024 - 2026</p>
+                    <p>Coordinated between the Placement Office and students, communicated placement updates, assisted with placement portals, and guided classmates through recruitment activities.</p>
+                </div>
+            </article>
+        </div>
+    </section>
 
     <!-- Contact Section -->
     <section id="contact" class="contact section-padding bg-alt">
@@ -398,7 +453,7 @@
                     <div class="social-links">
                         <a href="https://linkedin.com/in/kamalraj11" target="_blank" aria-label="LinkedIn"><i
                                 class="fa-brands fa-linkedin-in"></i></a>
-                        <a href="#" target="_blank" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="https://github.com/Kamal-Raj-AP" target="_blank" rel="noopener" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
                     </div>
                 </div>
 
@@ -423,7 +478,7 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container">
-            <p>&copy; <span id="currentYear">2026</span> Kamal Raj. All Rights Reserved.</p>
+            <p>&copy; <span id="currentYear">2026</span> Kamal Raj A P. All Rights Reserved.</p>
         </div>
     </footer>
 
@@ -436,3 +491,4 @@
 </body>
 
 </html>
+
