@@ -4,9 +4,7 @@ Welcome to my personal portfolio website! This portfolio showcases my skills, pr
 
 ## 🚀 Live Demo
 
-You can view the live website here:
 
-👉 https://kamal-raj-ap.github.io/portfolio/
 
 ## 📌 About
 
