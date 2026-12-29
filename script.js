@@ -15,7 +15,7 @@ const db = firebase.firestore();
 // EmailJS Configuration
 // Paste your Public Key from EmailJS Dashboard -> Account -> General -> Public Key
 const emailjsConfig = {
-  publicKey: "",
+  publicKey: "nZDu-fzbhJ1UxwVP4",
   serviceId: "service_w7x3hoo",
   templateId: "template_2lfnqvn"
 };
