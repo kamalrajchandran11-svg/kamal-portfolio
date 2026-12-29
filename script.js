@@ -12,6 +12,20 @@ const firebaseConfig = {
 firebase.initializeApp(firebaseConfig);
 const db = firebase.firestore();
 
+// EmailJS Configuration
+// Paste your Public Key from EmailJS Dashboard -> Account -> General -> Public Key
+const emailjsConfig = {
+  publicKey: "",
+  serviceId: "service_w7x3hoo",
+  templateId: "template_2lfnqvn"
+};
+
+if (window.emailjs && emailjsConfig.publicKey.trim()) {
+  emailjs.init({
+    publicKey: emailjsConfig.publicKey.trim()
+  });
+}
+
 // Set current year in footer
 document.getElementById('currentYear').textContent = new Date().getFullYear();
 
@@ -127,20 +141,47 @@ if(contactForm) {
         const btn = this.querySelector('button');
         const originalText = btn.innerHTML;
         
-        const name = document.getElementById('name').value;
-        const email = document.getElementById('email').value;
-        const message = document.getElementById('message').value;
+        const name = document.getElementById('name').value.trim();
+        const email = document.getElementById('email').value.trim();
+        const message = document.getElementById('message').value.trim();
         
         // Visual feedback during submission
+        btn.disabled = true;
         btn.innerHTML = 'Sending... <i class="fa-solid fa-spinner fa-spin"></i>';
         
         try {
-            await db.collection("contacts").add({
+            if (!window.emailjs) {
+                throw new Error("EmailJS SDK failed to load.");
+            }
+            if (!emailjsConfig.publicKey.trim()) {
+                throw new Error("EmailJS Public Key is missing. Paste it into emailjsConfig.publicKey in script.js.");
+            }
+
+            const templateParams = {
                 name: name,
+                from_name: name,
                 email: email,
-                message: message,
-                timestamp: firebase.firestore.FieldValue.serverTimestamp()
-            });
+                from_email: email,
+                reply_to: email,
+                message: message
+            };
+
+            const [firestoreResult, emailResult] = await Promise.allSettled([
+                db.collection("contacts").add({
+                    name: name,
+                    email: email,
+                    message: message,
+                    timestamp: firebase.firestore.FieldValue.serverTimestamp()
+                }),
+                emailjs.send(emailjsConfig.serviceId, emailjsConfig.templateId, templateParams)
+            ]);
+
+            if (firestoreResult.status === 'rejected') {
+                console.error("Error adding document to Firestore: ", firestoreResult.reason);
+            }
+            if (emailResult.status === 'rejected') {
+                throw emailResult.reason;
+            }
             
             // Simple visual feedback
             btn.innerHTML = 'Sent Successfully! <i class="fa-solid fa-check"></i>';
@@ -151,15 +192,17 @@ if(contactForm) {
             setTimeout(() => {
                 btn.innerHTML = originalText;
                 btn.style.background = '';
+                btn.disabled = false;
             }, 3000);
         } catch (error) {
-            console.error("Error adding document: ", error);
+            console.error("Error sending message: ", error);
             btn.innerHTML = 'Error! Try Again <i class="fa-solid fa-xmark"></i>';
             btn.style.background = 'linear-gradient(135deg, #ef4444, #dc2626)';
             
             setTimeout(() => {
                 btn.innerHTML = originalText;
                 btn.style.background = '';
+                btn.disabled = false;
             }, 3000);
         }
     });
