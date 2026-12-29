@@ -56,7 +56,7 @@ Example:
 Clone the repository
 
 ```bash
-git clone https://github.com/kamal-raj-ap/portfolio.git
+git clone https://github.com/kamalrajchandran11-svg/kamal-portfolio.git
 ```
 
 Go to the project folder
@@ -72,7 +72,7 @@ Open `index.html` in your browser.
 Kamal Raj
 
 GitHub:
-https://github.com/kamal-raj-ap
+https://github.com/kamalrajchandran11-svg
 
 LinkedIn:
 (Add your LinkedIn profile)
